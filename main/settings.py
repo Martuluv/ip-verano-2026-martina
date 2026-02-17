@@ -120,3 +120,9 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 # VARIABLES QUE INTEGRAN LOS REDIRECTS DE AUTH
 LOGIN_REDIRECT_URL = 'index-page'
 LOGOUT_REDIRECT_URL = 'index-page'
+
+ #Carpeta donde se guardan los archivos subidos (imágenes de personajes)
+MEDIA_ROOT = os.path.join(BASE_DIR, "media")
+
+# URL para acceder a esas imágenes desde el navegador
+MEDIA_URL = "/media/"
