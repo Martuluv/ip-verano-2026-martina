@@ -18,3 +18,9 @@ urlpatterns = [
 
     path('exit/', views.exit, name='exit'),
 ]
+from django.conf import settings
+from django.conf.urls.static import static
+
+# Esto sirve las imágenes durante el desarrollo
+if settings.DEBUG:
+    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
